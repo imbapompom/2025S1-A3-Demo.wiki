@@ -31,12 +31,13 @@ The analysis should also related with the technique you used, not the `if-else` 
 
 ### Demo
 
-![Demo 1](images/splendor_demo1.gif)
+![splendor_demo1](https://github.com/user-attachments/assets/76fd9a3c-83e5-45f8-aac0-99a7906bf749)
+
 
 #### Group results: Game - ?/?/? 
 #### Tournament results: Position - ?
 
-![Demo 1](images/standing1.png)
+![standing1](https://github.com/user-attachments/assets/04475f11-87db-4f08-a912-bbfa74b229db)
 
 #### Strategy summary
 
